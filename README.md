@@ -84,3 +84,7 @@ Five-minute skeptic test: `sh examples/demo.sh`.
 ```sh
 python -m unittest discover -s tests
 ```
+
+## License
+
+Apache-2.0 — see [LICENSE](LICENSE).
